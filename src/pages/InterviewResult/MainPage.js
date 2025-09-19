@@ -6,7 +6,7 @@ export default function MainPage() {
   const navigate = useNavigate();
 
   const playVideo = () => navigate('/interview-result/play-video');
-  const redoInterview = () => navigate('/');
+  const redoInterview = () => navigate('/connection');
 
   return (
     <div className={styles.newMainContainer}>
