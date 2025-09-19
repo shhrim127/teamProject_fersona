@@ -14,7 +14,7 @@ export default function FeedbackReport() {
         
         <div className={styles.centerControls}>
           <div className={styles.reportMainButton}>
-            <span>📄</span>
+            <span>🔊</span>
             발화 속도 피드백 확인하기
           </div>
         </div>
