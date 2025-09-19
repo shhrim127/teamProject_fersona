@@ -130,6 +130,13 @@ export default function InterviewReport() {
 
   return (
     <div className={styles.reportContainer}>
+      <div className={styles.headerSection}>
+      <div className={styles.reportMainButton}>
+        <span>📊</span>
+        면접 결과 리포트 확인하기
+      </div>
+    </div>
+
       <div className={styles.backSection}>
         <button className={styles.backButton} onClick={() => navigate(-1)}>← 돌아가기</button>
       </div>
