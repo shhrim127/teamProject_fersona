@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from "react-route
 import Home from "./pages/Home/Home";
 import ReportMenu from "./pages/ReportMenu/ReportMenu";
 import Header from "./components/Header/Header";
-import './App.css';
 
 // Header를 조건부로 렌더링하는 Wrapper 컴포넌트
 function AppWrapper() {

@@ -1,0 +1,203 @@
+.reportContainer {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  padding: 20px;
+}
+
+.headerSection {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.reportMainButton {
+  background: #fff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.backSection {
+  margin-bottom: 20px;
+}
+
+.backButton {
+  background-color: #4A90E2;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.backButton:hover {
+  background-color: #357ABD;
+}
+
+.tabSection {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.tabBtn {
+  background-color: #ffff;
+  color: #666;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tabBtn.active {
+  background-color: #4A90E2;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.tabBtn:hover:not(.active) {
+  background-color: #e0e0e0;
+  transform: translateY(-1px);
+}
+
+.mainContentArea {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  overflow: hidden;
+  min-height: 500px;
+}
+
+.contentLayout {
+  display: flex;
+  height: 100%;
+  min-height: 500px;
+}
+
+.leftSection {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+}
+
+.chartPlaceholder {
+  width: 100%;
+  max-width: 400px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rightSection {
+  width: 300px;
+  padding: 40px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.legendList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.legendCircle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legendText {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.fullWidthContent {
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tableContainer {
+  width: 100%;
+  max-width: 800px;
+}
+
+.analysisTable {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.analysisTable th {
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.analysisTable td {
+  padding: 16px 18px;
+  text-align: center;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.analysisTable tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.analysisTable tbody tr:hover {
+  background-color: #e3f2fd;
+  transition: background-color 0.2s;
+}
+
+.analysisTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.chartContainer {
+  width: 100%;
+  max-width: 900px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+}
