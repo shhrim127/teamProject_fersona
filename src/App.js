@@ -7,7 +7,9 @@ import InterviewReport from "./pages/InterviewResult/Check/ResultReportCheck/Res
 import FeedbackReport from "./pages/InterviewResult/Check/IgnitionFeedback/IgnitionFeedbackCheck";
 import VideoPlayerPage from "./pages/InterviewResult/Check/VideoPlayCheck/VideoPlayCheck";
 import Connection from "./pages/Connection/Connection";  
+import Interview from "./pages/Interview/Interview";
 import Header from "./components/Header/Header";
+import { Check } from "lucide-react";
 
 function AppWrapper() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -29,7 +31,9 @@ function AppWrapper() {
         <Route path="/interview-result/interview-report" element={<InterviewReport />} />
         <Route path="/interview-result/feedback-report" element={<FeedbackReport />} />
         <Route path="/interview-result/play-video" element={<VideoPlayerPage />} />
-        <Route path="/connection" element={<Connection />} />  {/* 추가 */}
+        <Route path="/connection" element={<Connection />} />  
+        <Route path="/interview" element={<Interview />} />
+        <Route path="/check" element={<Check />} />
       </Routes>
     </>
   );

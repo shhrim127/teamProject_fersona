@@ -138,7 +138,7 @@ export default function InterviewReport() {
     </div>
 
       <div className={styles.backSection}>
-        <button className={styles.backButton} onClick={() => navigate(-1)}>← 돌아가기</button>
+        <button className={styles.backButton} onClick={() => navigate(-1)}>← 메뉴로 돌아가기</button>
       </div>
 
       <div className={styles.tabSection}>
