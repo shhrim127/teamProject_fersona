@@ -21,7 +21,7 @@ export default function Home() {
           면접에 적합한 태도를 잡아보세요.
         </p>
         <button
-          onClick={() => navigate("/report-menu")}
+          onClick={() => navigate("/connection")}
           className={styles.startButton}
         >
           지금 시작하기

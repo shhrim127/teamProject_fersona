@@ -9,7 +9,7 @@ export default function VideoPlayerPage() {
     <div className={styles.videoPageContainer}>
       <div className={styles.videoHeader}>
         <h1>면접 영상 재생하기</h1>
-        <button onClick={() => navigate(-1)}>← 돌아가기</button>
+        <button onClick={() => navigate(-1)}>← 메뉴로 돌아가기</button>
       </div>
       
       <div className={styles.videoPlaceholder}>
