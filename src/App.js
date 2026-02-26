@@ -33,7 +33,6 @@ function AppWrapper() {
         <Route path="/interview-result/play-video" element={<VideoPlayerPage />} />
         <Route path="/connection" element={<Connection />} />  
         <Route path="/interview" element={<Interview />} />
-        <Route path="/check" element={<Check />} />
       </Routes>
     </>
   );

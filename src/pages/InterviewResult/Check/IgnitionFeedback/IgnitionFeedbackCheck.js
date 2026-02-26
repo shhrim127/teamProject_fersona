@@ -9,12 +9,12 @@ export default function FeedbackReport() {
     <div className={styles.reportContainer}>
       <div className={styles.reportNav}>
         <div className={styles.topLeftNav}>
-          <button className={styles.reportBackButton} onClick={() => navigate(-1)}>← 돌아가기</button>
+          <button className={styles.reportBackButton} onClick={() => navigate(-1)}>← 메뉴로 돌아가기</button>
         </div>
         
         <div className={styles.centerControls}>
           <div className={styles.reportMainButton}>
-            <span>📄</span>
+            <span>🔊</span>
             발화 속도 피드백 확인하기
           </div>
         </div>
